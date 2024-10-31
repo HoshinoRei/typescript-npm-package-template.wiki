@@ -14,4 +14,4 @@ A function just return "Hello world!"
 
 ## Defined in
 
-[index.ts:5](https://github.com/HoshinoRei/typescript-npm-package-template/blob/e3f4812deee85b2e9ecf9cfffd4c0d4561d9c0d2/src/index.ts#L5)
+[index.ts:5](https://github.com/HoshinoRei/typescript-npm-package-template/blob/20d989068b1026caeaa6ef14c832f111d94e11dd/src/index.ts#L5)
