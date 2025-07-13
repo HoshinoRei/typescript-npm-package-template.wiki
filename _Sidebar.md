@@ -2,4 +2,4 @@
 
 ### Functions
 
-- [hello](../wiki/Function.hello)
+*   [hello](../wiki/Function.hello)
