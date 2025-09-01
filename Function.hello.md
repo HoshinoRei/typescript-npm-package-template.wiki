@@ -4,7 +4,7 @@
 
 > **hello**(): `string`
 
-Defined in: [index.ts:5](https://github.com/HoshinoRei/typescript-npm-package-template/blob/ba3f5769565ec06cbe79b6326d2023fa6d5ce429/src/index.ts#L5)
+Defined in: [index.ts:5](https://github.com/HoshinoRei/typescript-npm-package-template/blob/305e26e566b41d19dd27a7a67fad8a1694a36250/src/index.ts#L5)
 
 A function just return "Hello world!"
 
